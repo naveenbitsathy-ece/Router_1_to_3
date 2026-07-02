@@ -70,6 +70,7 @@ always@(posedge clk)
 begin 
 if(!rst_n)
   data_out <= 0;
+
 else if(detect_add && pkt_valid && data_in[1:0]!=2'd3)
   data_out <= data_out;
 else if(lfd_state)
@@ -80,6 +81,7 @@ else if(ld_state && fifo_full)
   data_out <= data_out; 
 else if(laf_state)
   data_out <= fifo_full_reg;
+ 
 end
 //Logic for parity_done 
 always@(posedge clk)
@@ -111,4 +113,5 @@ if(!rst_n)
 else if(parity_done && (packet_parity_reg != internal_parity_reg))
  err <= 1;
 end 
+
 endmodule 

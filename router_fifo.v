@@ -36,8 +36,10 @@ end
 
 assign full=(wr_ptr  == {!rd_ptr[4],rd_ptr[3:0]});   //Full logic 
 assign empty=(rd_ptr==wr_ptr);                       //empty logic 
-
-
+initial
+begin 
+//$display("empty=%b",empty);
+end 
 //----------------------------------------------------------------------------------
 //Write logic 
 always@(posedge clk)

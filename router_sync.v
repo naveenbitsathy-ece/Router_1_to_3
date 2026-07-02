@@ -34,6 +34,7 @@ begin
     temp_reg<=0;
     else if(detect_add)
       temp_reg<=data_in;
+   //   $display("data_in=%b",data_in);
 end 
 
 //fifo full

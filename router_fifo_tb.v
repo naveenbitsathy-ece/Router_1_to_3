@@ -101,7 +101,7 @@ end
 
 initial
  begin
-    $monitor("Time=%0t rst_n=%b soft_rst=%b  rd_en=%b wr_en=%b data_in=%b",
-    $time,rst_n,soft_rst,rd_enb,wr_enb,data_in);
+    $monitor("Time=%0t rst_n=%b soft_rst=%b  rd_en=%b wr_en=%b full=%b empty=%b data_in=%b data_out=%b",
+    $time,rst_n,soft_rst,rd_enb,wr_enb,full,empty,data_in,data_out);
 end
 endmodule
