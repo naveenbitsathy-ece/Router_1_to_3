@@ -37,7 +37,7 @@ always@(posedge clk)
 begin 
 if(!rst_n)
      fifo_full_reg<=0;
-else if(detect_add && pkt_valid) 
+     else if (ld_state && fifo_full) 
      fifo_full_reg <= data_in;
 end 
 
